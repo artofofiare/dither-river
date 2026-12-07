@@ -4,7 +4,7 @@ An animated, ordered (Bayer 8×8) dither field drawn on a `<canvas>`. It drifts 
 
 ![A browser window with the dither river flowing through its hero, over the footer river on black, beside a Claude prompt: "add the dither river to my site"](demo/preview.png)
 
-Made by [Art of Ofiare](https://github.com/artofofiare).
+Made by [David Ofiare](https://github.com/artofofiare).
 
 ## Two variants
 
@@ -38,4 +38,4 @@ Options: `variant` (`"hero"` or `"footer"`), `cell`, `palette` (`"light"`, `"dar
 
 ## Licence
 
-[MIT](LICENSE) © Art of Ofiare
+[MIT](LICENSE) ©2026, Art of Ofiare
