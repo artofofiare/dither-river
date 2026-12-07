@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><body style="margin:0;background:#e5e4e4">
+<!-- Serve this folder (e.g. `npx serve demo`) and open it; ES modules do not load from file:// -->
+<section style="position:relative;height:600px"><canvas id="a" style="position:absolute;left:0;bottom:-140px;width:64%;height:calc(62% + 140px);image-rendering:pixelated;-webkit-mask-image:linear-gradient(90deg,#000 50%,transparent 98%);mask-image:linear-gradient(90deg,#000 50%,transparent 98%)"></canvas></section>
+<div style="height:300px"></div>
+<footer style="position:relative;background:#000;height:500px"><canvas id="b" style="position:absolute;left:0;bottom:0;width:100%;height:400px;image-rendering:pixelated"></canvas></footer>
+<script type="module">import {ditherRiver} from "./dither-river.js"; ditherRiver(a,{variant:"hero"}); ditherRiver(b,{variant:"footer"});</script></body></html>
