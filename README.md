@@ -2,7 +2,7 @@
 
 An animated, ordered (Bayer 8×8) dither field drawn on a `<canvas>`. It drifts slowly like water, and the pointer pushes through it like a finger in a river, leaving a short rainbow wake. It is packaged as a [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview), so you can ask Claude to "add the dither river" to any page.
 
-![Dither River preview: hero variant on a light background, footer variant on black](demo/preview.png)
+![A browser window with the dither river flowing through its hero, over the footer river on black, beside a Claude prompt: "add the dither river to my site"](demo/preview.png)
 
 Made by [Art of Ofiare](https://github.com/artofofiare).
 
