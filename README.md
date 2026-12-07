@@ -4,7 +4,7 @@ An animated, ordered (Bayer 8×8) dither field drawn on a `<canvas>`. It drifts 
 
 ![Dither River preview: hero variant on a light background, footer variant on black](demo/preview.png)
 
-Made by [Art of Ofiare](https://github.com/artofofiare).
+Made by [David Ofiare](https://github.com/artofofiare).
 
 ## Two variants
 
@@ -38,4 +38,4 @@ Options: `variant` (`"hero"` or `"footer"`), `cell`, `palette` (`"light"`, `"dar
 
 ## Licence
 
-[MIT](LICENSE) © Art of Ofiare
+[MIT](LICENSE) ©2026, Art of Ofiare
