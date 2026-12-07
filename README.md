@@ -35,3 +35,7 @@ Then ask Claude something like "add the dither river footer to this page".
 ```
 
 Options: `variant` (`"hero"` or `"footer"`), `cell`, `palette` (`"light"`, `"dark"` or your own colours), `spill`, `rainbow`, `speed`. The full CSS for each variant and a React wrapper are in [`SKILL.md`](dither-river/SKILL.md). [`demo/index.html`](demo/index.html) shows both variants; serve the folder over HTTP to open it.
+
+## Licence
+
+[MIT](LICENSE) © Art of Ofiare
